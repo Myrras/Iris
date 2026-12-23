@@ -11,6 +11,12 @@ Forked from
 see `CLAUDE.md` for the conventions and the rule that skeleton changes flow back
 there as a PR.
 
+## Install (macOS)
+
+The app is not notarized: on first launch, allow it once via System Settings →
+Privacy & Security → Open Anyway. If an already-downloaded older release is
+reported as "damaged", run `xattr -cr /Applications/Iris.app`.
+
 ## Layout
 
 ```
